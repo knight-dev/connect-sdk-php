@@ -3,3 +3,5 @@ composer.lock
 .phpunit.cache/
 .phpstan.cache/
 .php-cs-fixer.cache
+config.bat
+node_modules
